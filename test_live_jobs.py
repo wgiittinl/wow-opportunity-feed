@@ -3,6 +3,8 @@ from unittest.mock import patch
 import live_jobs as j
 NOW=dt.datetime(2026,11,28,12,tzinfo=dt.timezone.utc)
 class TestJobs(unittest.TestCase):
+ def setUp(self):
+  mock=patch.object(j.hot_sources,"fetch",return_value=[]);mock.start();self.addCleanup(mock.stop)
  def gh(self,**kw):return dict(id=1,title='Engineer',absolute_url='https://job-boards.greenhouse.io/moniepoint/jobs/1',location={'name':'Remote, Lagos, Nigeria'},**kw)
  def parse(self,row):return j.normalize(row,'greenhouse','moniepoint','Moniepoint',NOW)
  def test_country_remote(self):

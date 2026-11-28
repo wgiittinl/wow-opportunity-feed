@@ -6,6 +6,7 @@ from urllib.request import Request,build_opener,HTTPRedirectHandler
 from urllib.parse import urlsplit
 from concurrent.futures import ThreadPoolExecutor
 import research
+import hot_sources
 UTC=dt.timezone.utc
 SOURCES=[('greenhouse','moniepoint','Moniepoint'),('greenhouse','paystack','Paystack'),('lever','aleph','Aleph'),('greenhouse','remotecom','Remote'),('greenhouse','givedirectly','GiveDirectly'),('greenhouse','oneacrefundglobal','One Acre Fund'),('greenhouse','sandtechholdingslimited','Sand Technologies'),('greenhouse','alu','African Leadership University')]
 COUNTRIES=json.loads(Path(__file__).with_name('countries.json').read_text())
@@ -107,8 +108,12 @@ def build(previous,now):
         rows,partial=grants(now);status='partial' if partial else 'ok';result+=rows;statuses['grants-research']={'status':status,'count':len(rows)}
     except Exception as e:
         rows=retain('grants-research');result+=rows;statuses['grants-research']={'status':'failed: '+type(e).__name__,'count':len(rows)}
+    try:
+        rows=hot_sources.fetch(now); statuses['ui-recruitment']={'status':'ok','count':len(rows)};result+=rows
+    except Exception as e:
+        rows=retain('ui-recruitment');statuses['ui-recruitment']={'status':'failed: '+type(e).__name__,'count':len(rows)};result+=rows
     # Deduplicate by canonical source URL. A successful full board response drops removed jobs immediately.
-    unique={x['url'].split('?')[0]:x for x in result}; items=sorted(unique.values(),key=lambda x:(x['deadline'] or '9999',x['organization'],x['title']))
+    unique={x['url'].split('?')[0]:x for x in result}; items=sorted(unique.values(),key=lambda x:(x['deadline'] or '9999',x['organization'],x['title'])); hot_sources.mark_first_seen(items,old,now)
     if len(items)>6000:raise ValueError('feed cap exceeded; review sources')
     return {'schema':1,'generatedAt':iso(now),'sources':statuses,'items':items}
 

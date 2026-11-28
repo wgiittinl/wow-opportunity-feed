@@ -15,9 +15,9 @@ jobs:
     env:
       RELIEFWEB_APPNAME: ${{ vars.RELIEFWEB_APPNAME }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Audit before refresh
-        run: python3 -m unittest -v test_research test_live_jobs
+        run: python3 -m unittest -v test_research test_live_jobs test_hot_sources
       - name: Rebuild public source feed
         run: python3 live_jobs.py feed.json
       - name: Publish public source metadata only
