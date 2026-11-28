@@ -7,8 +7,9 @@ from urllib.parse import urlsplit
 from concurrent.futures import ThreadPoolExecutor
 import research
 import hot_sources
+import deadline_intelligence
 UTC=dt.timezone.utc
-SOURCES=[('greenhouse','moniepoint','Moniepoint'),('greenhouse','paystack','Paystack'),('lever','aleph','Aleph'),('greenhouse','remotecom','Remote'),('greenhouse','givedirectly','GiveDirectly'),('greenhouse','oneacrefundglobal','One Acre Fund'),('greenhouse','sandtechholdingslimited','Sand Technologies'),('greenhouse','alu','African Leadership University')]
+SOURCES=[('greenhouse','moniepoint','Moniepoint'),('greenhouse','paystack','Paystack'),('lever','aleph','Aleph'),('greenhouse','remotecom','Remote'),('greenhouse','givedirectly','GiveDirectly'),('greenhouse','oneacrefundglobal','One Acre Fund'),('greenhouse','sandtechholdingslimited','Sand Technologies'),('greenhouse','alu','African Leadership University'),('greenhouse','oneacrefundnigeria','One Acre Fund - Nigeria'),('greenhouse','beaconpowerservices','Beacon Power Services'),('greenhouse','jumia','Jumia'),('lever','caliza-financial-technologies','Caliza'),('greenhouse','canonicaljobs','Canonical')]
 COUNTRIES=json.loads(Path(__file__).with_name('countries.json').read_text())
 ALIASES={'USA':'United States','UK':'United Kingdom','UAE':'United Arab Emirates','Czech Republic':'Czechia','Ivory Coast':"Côte d'Ivoire",'Lagos':'Nigeria','Abuja':'Nigeria','Port Harcourt':'Nigeria','Ibadan':'Nigeria','Kano':'Nigeria'}
 class NoRedirect(HTTPRedirectHandler):
@@ -68,7 +69,7 @@ def normalize(r,kind,board,org,now):
 def fetch_board(src,now):
     kind,board,org=src
     if kind=='greenhouse':
-        data=request(f'https://boards-api.greenhouse.io/v1/boards/{board}/jobs'); rows=data.get('jobs'); total=(data.get('meta') or {}).get('total');
+        data=request(f'https://boards-api.greenhouse.io/v1/boards/{board}/jobs'+('?content=true' if board=='oneacrefundnigeria' else '')); rows=data.get('jobs'); total=(data.get('meta') or {}).get('total');
         if not isinstance(rows,list) or (isinstance(total,int) and total!=len(rows)):raise ValueError('incomplete board')
     else:
         rows=[]
@@ -79,7 +80,26 @@ def fetch_board(src,now):
             if len(batch)<100:break
         else:raise ValueError('board pagination limit')
     if len(rows)>2000:raise ValueError('board cap exceeded')
-    out=[x for row in rows if (x:=normalize(row,kind,board,org,now))]
+    out=[]
+    detail_checks=0
+    for row in rows:
+        x=normalize(row,kind,board,org,now)
+        if not x:continue
+        if board=='oneacrefundnigeria':
+            day,conflict=deadline_intelligence.description_date(row.get('content'))
+            if conflict:raise ValueError('conflicting application deadline')
+            if day and detail_checks<12 and re.fullmatch(r'\d{1,20}',str(row['id'])):
+                detail_checks+=1
+                try:
+                    detail=request(f'https://boards-api.greenhouse.io/v1/boards/{board}/jobs/{row["id"]}')
+                except Exception as e:
+                    # Source-level failure: report it and retain only recent previous records.
+                    raise ValueError('deadline detail check failed') from e
+                x=deadline_intelligence.vet(row,x,now,detail)
+            elif day:
+                # Explicit failure avoids silently presenting incomplete coverage as success.
+                raise ValueError('deadline detail cap reached')
+        if x:out.append(x)
     if rows and not out:raise ValueError('no parseable public jobs')
     return list({x['id']:x for x in out}.values())
 
