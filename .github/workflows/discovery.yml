@@ -1,0 +1,30 @@
+name: WOW bounded institutional discovery pilot
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: wow-radar
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test discovery and resume logic
+        working-directory: discovery
+        run: python3 -m unittest -v test_discover test_discover_v2 test_rolling
+      - name: Research at most ten institutions
+        run: python3 discovery/rolling.py discovery/candidate-registry.json discovery/state.json discovery/summary.json --limit 10
+      - name: Save public candidate progress only
+        run: |
+          git config user.name 'WOW Discovery bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- discovery/state.json discovery/summary.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update bounded discovery progress (not published opportunities)'
+            git push origin HEAD:main
+          fi
