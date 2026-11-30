@@ -42,3 +42,32 @@ jobs:
           s=json.loads(Path('.wow-news-state/global-evidence-review.json').read_text())
           print({k:s[k] for k in ('queued','withRelatedMetadata','verified','published','indexStatus')})
           PY
+  publish_official:
+    needs: research
+    if: ${{ !cancelled() }}
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test publication policy and ranking
+        run: |
+          python news-engine/official_preview.py --self-test
+          python news-engine/publish_official.py --self-test
+          python news-engine/rank_published.py --self-test
+      - name: Recheck and replenish official source links
+        run: python news-engine/publish_official.py --feed news/published.json --apply
+      - name: Publish changed feed only
+        run: |
+          git diff --quiet -- news/published.json && { echo 'No feed change'; exit 0; }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- news/published.json
+          git commit -m 'Refresh source-confirmed official news links'
+          git push origin HEAD:main
