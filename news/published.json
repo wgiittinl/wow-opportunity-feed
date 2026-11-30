@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "title": "WIPO introduces an AI assistant for its global innovation index",
+      "source": "WIPO (official announcement)",
+      "publishedAt": "2026-11-26",
+      "url": "https://www.wipo.int/en/web/economics/news",
+      "verified": true,
+      "verificationMethod": "Manual primary-source review",
+      "publicationAuthorized": true
+    },
+    {
+      "title": "African development banks strengthen support for small businesses",
+      "source": "African Development Bank (official announcement)",
+      "publishedAt": "2026-11-25",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-ebrd-step-partnership-98938",
+      "verified": true,
+      "verificationMethod": "Manual primary-source review",
+      "publicationAuthorized": true
+    },
+    {
+      "title": "Sierra Leone receives $750,000 for regional data embassy preparations",
+      "source": "African Development Bank (official announcement)",
+      "publishedAt": "2026-11-24",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-backs-sierra-leones-bid-98898",
+      "verified": true,
+      "verificationMethod": "Manual primary-source review",
+      "publicationAuthorized": true
+    },
+    {
+      "title": "AWS introduces GPU acceleration for Lambda Managed Instances",
+      "source": "AWS (official announcement)",
+      "publishedAt": "2026-11-18",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-gpu-managed-instances/",
+      "verified": true,
+      "verificationMethod": "Manual primary-source review",
+      "publicationAuthorized": true
+    },
+    {
+      "title": "Microsoft outlines its frontier AI ecosystem at Ignite 2026",
+      "source": "Microsoft (official announcement)",
+      "publishedAt": "2026-11-17",
+      "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
+      "verified": true,
+      "verificationMethod": "Manual primary-source review",
+      "publicationAuthorized": true
+    }
+  ]
+}
