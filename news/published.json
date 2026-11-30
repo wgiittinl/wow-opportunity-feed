@@ -7,7 +7,9 @@
       "url": "https://www.wipo.int/en/web/economics/news",
       "verified": true,
       "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true
+      "publicationAuthorized": true,
+      "attentionScore": 37.58,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
       "title": "African development banks strengthen support for small businesses",
@@ -16,7 +18,9 @@
       "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-ebrd-step-partnership-98938",
       "verified": true,
       "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true
+      "publicationAuthorized": true,
+      "attentionScore": 14.58,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
       "title": "Sierra Leone receives $750,000 for regional data embassy preparations",
@@ -25,7 +29,9 @@
       "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-backs-sierra-leones-bid-98898",
       "verified": true,
       "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true
+      "publicationAuthorized": true,
+      "attentionScore": 11.58,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
       "title": "AWS introduces GPU acceleration for Lambda Managed Instances",
@@ -34,7 +40,9 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-gpu-managed-instances/",
       "verified": true,
       "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true
+      "publicationAuthorized": true,
+      "attentionScore": 10,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
       "title": "Microsoft outlines its frontier AI ecosystem at Ignite 2026",
@@ -43,7 +51,9 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
       "verified": true,
       "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true
+      "publicationAuthorized": true,
+      "attentionScore": 10,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     }
   ]
 }
