@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "publishedAt": "2026-11-29T20:17:39+00:00",
+      "category": "Science & health",
+      "reusePolicy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "verificationMethod": "fresh official RSS metadata and matching HTML article title; claims not independently confirmed",
+      "source": "NASA (source-confirmed announcement)",
+      "sourceMetadataConfirmed": true,
+      "independenceVerified": false,
+      "verified": true,
+      "verificationScope": "Official publisher, date metadata and article title only; claims not independently verified",
+      "publicationAuthorized": true,
+      "approvalPolicy": "official-metadata-v1",
+      "breaking": false,
+      "attentionScore": 39.08,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
+    },
+    {
       "title": "WIPO introduces an AI assistant for its global innovation index",
       "source": "WIPO (official announcement)",
       "publishedAt": "2026-11-26",
@@ -8,7 +26,43 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 37.58,
+      "attentionScore": 37.54,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
+    },
+    {
+      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
+      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+      "publishedAt": "2026-11-27T14:22:00+00:00",
+      "category": "Science & health",
+      "reusePolicy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "verificationMethod": "fresh official RSS metadata and matching HTML article title; claims not independently confirmed",
+      "source": "NASA (source-confirmed announcement)",
+      "sourceMetadataConfirmed": true,
+      "independenceVerified": false,
+      "verified": true,
+      "verificationScope": "Official publisher, date metadata and article title only; claims not independently verified",
+      "publicationAuthorized": true,
+      "approvalPolicy": "official-metadata-v1",
+      "breaking": false,
+      "attentionScore": 32.34,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
+    },
+    {
+      "title": "FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+      "publishedAt": "2026-11-25T12:00:00+00:00",
+      "category": "Policy & regulation",
+      "reusePolicy": "https://search.ftc.gov/policy-notices/website-policy",
+      "verificationMethod": "fresh official RSS metadata and matching HTML article title; claims not independently confirmed",
+      "source": "FTC (source-confirmed announcement)",
+      "sourceMetadataConfirmed": true,
+      "independenceVerified": false,
+      "verified": true,
+      "verificationScope": "Official publisher, date metadata and article title only; claims not independently verified",
+      "publicationAuthorized": true,
+      "approvalPolicy": "official-metadata-v1",
+      "breaking": false,
+      "attentionScore": 16.04,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -19,7 +73,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 14.58,
+      "attentionScore": 14.54,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -30,7 +84,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 11.58,
+      "attentionScore": 11.54,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
