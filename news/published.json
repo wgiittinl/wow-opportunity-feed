@@ -15,7 +15,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 37.58,
+      "attentionScore": 36.86,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -26,7 +26,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 36.04,
+      "attentionScore": 35.32,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -44,7 +44,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 30.84,
+      "attentionScore": 30.12,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -62,7 +62,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 14.54,
+      "attentionScore": 13.82,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -73,18 +73,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 13.04,
-      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
-    },
-    {
-      "title": "Sierra Leone receives $750,000 for regional data embassy preparations",
-      "source": "African Development Bank (official announcement)",
-      "publishedAt": "2026-11-24",
-      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-backs-sierra-leones-bid-98898",
-      "verified": true,
-      "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true,
-      "attentionScore": 10.04,
+      "attentionScore": 12.32,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -107,6 +96,17 @@
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
       "attentionScore": 10,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
+    },
+    {
+      "title": "Sierra Leone receives $750,000 for regional data embassy preparations",
+      "source": "African Development Bank (official announcement)",
+      "publishedAt": "2026-11-24",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-backs-sierra-leones-bid-98898",
+      "verified": true,
+      "verificationMethod": "Manual primary-source review",
+      "publicationAuthorized": true,
+      "attentionScore": 9.32,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     }
   ]
