@@ -1,0 +1,44 @@
+name: WOW Global Intelligence shadow research
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 2,8,14,20 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: wow-radar
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore research checkpoint
+        uses: actions/cache/restore@v4
+        with:
+          path: .wow-news-state
+          key: wow-news-shadow-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: wow-news-shadow-v1-
+      - name: Test all engines
+        run: python news-engine/run.py --state .wow-news-state --self-test
+      - name: Collect, classify and discover evidence
+        run: python news-engine/run.py --state .wow-news-state
+      - name: Preserve research memory
+        if: always() && hashFiles('.wow-news-state/global-checkpoint.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .wow-news-state
+          key: wow-news-shadow-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Report aggregate counts only
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          s=json.loads(Path('.wow-news-state/global-evidence-review.json').read_text())
+          print({k:s[k] for k in ('queued','withRelatedMetadata','verified','published','indexStatus')})
+          PY
