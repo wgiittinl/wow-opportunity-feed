@@ -15,7 +15,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 35.96,
+      "attentionScore": 35.16,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -26,7 +26,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 34.43,
+      "attentionScore": 33.62,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -44,7 +44,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 29.22,
+      "attentionScore": 28.42,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -62,7 +62,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 12.93,
+      "attentionScore": 12.12,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -73,7 +73,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 11.43,
+      "attentionScore": 10.62,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -95,7 +95,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 8.43,
+      "attentionScore": 7.62,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     }
   ]
