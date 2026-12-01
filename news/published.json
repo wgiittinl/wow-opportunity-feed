@@ -15,7 +15,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 36.86,
+      "attentionScore": 35.96,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -26,7 +26,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 35.32,
+      "attentionScore": 34.43,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -44,7 +44,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 30.12,
+      "attentionScore": 29.22,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -62,7 +62,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 13.82,
+      "attentionScore": 12.93,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -73,7 +73,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 12.32,
+      "attentionScore": 11.43,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -88,17 +88,6 @@
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
-      "title": "Microsoft outlines its frontier AI ecosystem at Ignite 2026",
-      "source": "Microsoft (official announcement)",
-      "publishedAt": "2026-11-17",
-      "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
-      "verified": true,
-      "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true,
-      "attentionScore": 10,
-      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
-    },
-    {
       "title": "Sierra Leone receives $750,000 for regional data embassy preparations",
       "source": "African Development Bank (official announcement)",
       "publishedAt": "2026-11-24",
@@ -106,7 +95,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 9.32,
+      "attentionScore": 8.43,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     }
   ]
