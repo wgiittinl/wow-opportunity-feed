@@ -15,7 +15,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 35.16,
+      "attentionScore": 34.48,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -26,7 +26,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 33.62,
+      "attentionScore": 32.94,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -44,7 +44,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 28.42,
+      "attentionScore": 27.73,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -62,18 +62,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 12.12,
-      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
-    },
-    {
-      "title": "African development banks strengthen support for small businesses",
-      "source": "African Development Bank (official announcement)",
-      "publishedAt": "2026-11-25",
-      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-ebrd-step-partnership-98938",
-      "verified": true,
-      "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true,
-      "attentionScore": 10.62,
+      "attentionScore": 11.44,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -88,6 +77,17 @@
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
+      "title": "African development banks strengthen support for small businesses",
+      "source": "African Development Bank (official announcement)",
+      "publishedAt": "2026-11-25",
+      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-ebrd-step-partnership-98938",
+      "verified": true,
+      "verificationMethod": "Manual primary-source review",
+      "publicationAuthorized": true,
+      "attentionScore": 9.94,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
+    },
+    {
       "title": "Sierra Leone receives $750,000 for regional data embassy preparations",
       "source": "African Development Bank (official announcement)",
       "publishedAt": "2026-11-24",
@@ -95,7 +95,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 7.62,
+      "attentionScore": 6.94,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     }
   ]
