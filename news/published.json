@@ -15,7 +15,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 33.76,
+      "attentionScore": 32.95,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -26,7 +26,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 32.22,
+      "attentionScore": 31.41,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -44,7 +44,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 27.02,
+      "attentionScore": 26.21,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -62,18 +62,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 10.72,
-      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
-    },
-    {
-      "title": "AWS introduces GPU acceleration for Lambda Managed Instances",
-      "source": "AWS (official announcement)",
-      "publishedAt": "2026-11-18",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-gpu-managed-instances/",
-      "verified": true,
-      "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true,
-      "attentionScore": 10,
+      "attentionScore": 9.91,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -84,7 +73,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 9.22,
+      "attentionScore": 8.41,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -95,7 +84,7 @@
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
-      "attentionScore": 6.22,
+      "attentionScore": 5.41,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     }
   ]
