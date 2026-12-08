@@ -26,7 +26,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 15.84,
+      "attentionScore": 15.09,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -70,17 +70,6 @@
       "source": "African Development Bank (official announcement)",
       "publishedAt": "2026-11-25",
       "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-ebrd-step-partnership-98938",
-      "verified": true,
-      "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true,
-      "attentionScore": 0,
-      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
-    },
-    {
-      "title": "Sierra Leone receives $750,000 for regional data embassy preparations",
-      "source": "African Development Bank (official announcement)",
-      "publishedAt": "2026-11-24",
-      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-backs-sierra-leones-bid-98898",
       "verified": true,
       "verificationMethod": "Manual primary-source review",
       "publicationAuthorized": true,
