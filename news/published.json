@@ -26,7 +26,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 11.24,
+      "attentionScore": 10.51,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -45,24 +45,6 @@
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
       "attentionScore": 10,
-      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
-    },
-    {
-      "title": "FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
-      "publishedAt": "2026-11-25T12:00:00+00:00",
-      "category": "Policy & regulation",
-      "reusePolicy": "https://search.ftc.gov/policy-notices/website-policy",
-      "verificationMethod": "fresh official RSS metadata and matching HTML article title; claims not independently confirmed",
-      "source": "FTC (source-confirmed announcement)",
-      "sourceMetadataConfirmed": true,
-      "independenceVerified": false,
-      "verified": true,
-      "verificationScope": "Official publisher, date metadata and article title only; claims not independently verified",
-      "publicationAuthorized": true,
-      "approvalPolicy": "official-metadata-v1",
-      "breaking": false,
-      "attentionScore": 0,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     }
   ]
