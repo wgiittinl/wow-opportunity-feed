@@ -26,7 +26,7 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 12.86,
+      "attentionScore": 12.04,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     },
     {
@@ -62,17 +62,6 @@
       "publicationAuthorized": true,
       "approvalPolicy": "official-metadata-v1",
       "breaking": false,
-      "attentionScore": 0,
-      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
-    },
-    {
-      "title": "African development banks strengthen support for small businesses",
-      "source": "African Development Bank (official announcement)",
-      "publishedAt": "2026-11-25",
-      "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-ebrd-step-partnership-98938",
-      "verified": true,
-      "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true,
       "attentionScore": 0,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     }
