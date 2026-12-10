@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "title": "WIPO introduces an AI assistant for its global innovation index",
-      "source": "WIPO (official announcement)",
-      "publishedAt": "2026-11-26",
-      "url": "https://www.wipo.int/en/web/economics/news",
-      "verified": true,
-      "verificationMethod": "Manual primary-source review",
-      "publicationAuthorized": true,
-      "attentionScore": 20,
-      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
-    },
-    {
       "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
       "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
       "publishedAt": "2026-11-29T20:17:39+00:00",
