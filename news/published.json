@@ -17,24 +17,6 @@
       "breaking": false,
       "attentionScore": 10,
       "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
-    },
-    {
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-      "publishedAt": "2026-11-27T14:22:00+00:00",
-      "category": "Science & health",
-      "reusePolicy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "verificationMethod": "fresh official RSS metadata and matching HTML article title; claims not independently confirmed",
-      "source": "NASA (source-confirmed announcement)",
-      "sourceMetadataConfirmed": true,
-      "independenceVerified": false,
-      "verified": true,
-      "verificationScope": "Official publisher, date metadata and article title only; claims not independently verified",
-      "publicationAuthorized": true,
-      "approvalPolicy": "official-metadata-v1",
-      "breaking": false,
-      "attentionScore": 10,
-      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
     }
   ]
 }
