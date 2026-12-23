@@ -1,3 +1,22 @@
 {
-  "items": []
+  "items": [
+    {
+      "title": "Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "category": "Policy & regulation",
+      "reusePolicy": "https://search.ftc.gov/policy-notices/website-policy",
+      "verificationMethod": "fresh official RSS metadata and matching HTML article title; claims not independently confirmed",
+      "source": "FTC (source-confirmed announcement)",
+      "sourceMetadataConfirmed": true,
+      "independenceVerified": false,
+      "verified": true,
+      "verificationScope": "Official publisher, date metadata and article title only; claims not independently verified",
+      "publicationAuthorized": true,
+      "approvalPolicy": "official-metadata-v1",
+      "breaking": false,
+      "attentionScore": 28.09,
+      "attentionBasis": "Estimated editorial interest and freshness; not measured engagement"
+    }
+  ]
 }
